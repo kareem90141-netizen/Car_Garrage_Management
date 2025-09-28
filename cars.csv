@@ -1,0 +1,7 @@
+5
+ID,Brand,Model,Year,Price,Mileage,Fuel,Transmission,Color,Seats,EngineCC
+1,maruti,suzuki,2005,4200000,23,petrol,manual,white,4,400
+2,Mahindra,Thar,2023,1700000,23,Petrol,Manual,Black,4,4000
+3,Toyota,Supra,2003,20000000,21,nitro-gas,manual,white,2,5000
+4,Tata,Safari,2021,2000000,23,Petrol,Manual,White,6,6000
+5,Mercedes,benz,2025,30000000,23,Petrol,Automatic,Black,5,5000
